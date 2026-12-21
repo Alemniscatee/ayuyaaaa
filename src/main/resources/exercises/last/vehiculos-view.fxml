@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" spacing="12"
+      fx:controller="controladores.VehiculosController">
+    <padding><Insets top="18" right="18" bottom="18" left="18"/></padding>
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Label text="Inventario de vehículos"
+               style="-fx-font-size: 23; -fx-font-weight: bold;"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label fx:id="lblUsuario"/>
+        <Button text="Cerrar sesión" onAction="#salir"/>
+    </HBox>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS" prefHeight="230">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="48"/>
+            <TableColumn fx:id="colMarca" text="Marca" prefWidth="120"/>
+            <TableColumn fx:id="colModelo" text="Modelo" prefWidth="135"/>
+            <TableColumn fx:id="colAnio" text="Año" prefWidth="65"/>
+            <TableColumn fx:id="colPrecio" text="Precio" prefWidth="105"/>
+            <TableColumn fx:id="colKm" text="Km" prefWidth="90"/>
+            <TableColumn fx:id="colEstado" text="Estado" prefWidth="130"/>
+        </columns>
+    </TableView>
+    <GridPane hgap="12" vgap="9">
+        <Label text="Marca" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" GridPane.rowIndex="0"
+                   GridPane.columnIndex="1"/>
+        <Label text="Modelo" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtModelo" GridPane.rowIndex="0"
+                   GridPane.columnIndex="3"/>
+        <Label text="Año" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAnio" GridPane.rowIndex="1"
+                   GridPane.columnIndex="1"/>
+        <Label text="Precio" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+        <TextField fx:id="txtPrecio" GridPane.rowIndex="1"
+                   GridPane.columnIndex="3" promptText="22000.00"/>
+        <Label text="Km" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtKm" GridPane.rowIndex="2"
+                   GridPane.columnIndex="1"/>
+        <Label text="Estado" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+        <ComboBox fx:id="cmbEstado" GridPane.rowIndex="2"
+                  GridPane.columnIndex="3" prefWidth="180"/>
+    </GridPane>
+    <HBox spacing="8">
+        <Button text="Insertar" onAction="#insertar"/>
+        <Button text="Modificar" onAction="#actualizar"/>
+        <Button text="Eliminar" onAction="#eliminar"/>
+        <Button text="Limpiar" onAction="#limpiar"/>
+        <Button text="Recargar" onAction="#recargar"/>
+    </HBox>
+    <Label fx:id="lblMensaje" wrapText="true"/>
+</VBox>

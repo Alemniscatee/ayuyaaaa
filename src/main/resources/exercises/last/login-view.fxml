@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" spacing="12" alignment="CENTER"
+      fx:controller="controladores.LoginController"
+      style="-fx-background-color: #f4f7fa;">
+    <padding><Insets top="24" right="55" bottom="24" left="55"/></padding>
+    <Label text="AutoESFOT" style="-fx-font-size: 27; -fx-font-weight: bold;"/>
+    <Label text="Acceso al inventario"/>
+    <TextField fx:id="txtUsuario" promptText="Usuario"/>
+    <PasswordField fx:id="txtClave" promptText="Contraseña"/>
+    <Button text="Ingresar" onAction="#ingresar" defaultButton="true"
+            style="-fx-background-color: #126b70; -fx-text-fill: white;"/>
+    <Label fx:id="lblMensaje" wrapText="true"/>
+</VBox>
